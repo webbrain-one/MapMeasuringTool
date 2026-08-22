@@ -1,3 +1,5 @@
+
+
 ![GitHub Logoa](/icon/favicon128_128.ico)
 # Super Measuring Tool
 这是一个依照地图提供的比列尺，进行测距的工具。
@@ -20,7 +22,7 @@
 
 ## 其他操作介绍
 - 1    Up   （ ↑ ） 键：可以在SMT与游戏之间自由切换；
-- 2 Down （ ↓ ） 键：与Up键相似， 但可以隐藏STM在屏幕上的图形，如果还想使用，必须再次按下；
+- 2 Down （ ↓ ） 键：与Up键相似， 但可以隐藏SMT在屏幕上的图形，如果还想使用，必须再次按下；
 - 3   Left   （←） 键：关闭SMT，建议用词关闭SMT工具；
 ## 多余介绍（SMT中关于方位、密位的计算方法）
 - 1 方位计算 ：按住鼠标左键（起始点）， 拖动鼠标（终点），期间形成一条直线，可看做向量v1，从起始点往正北方发出射线，取模100，得到向量v2，夹角是通过v1 、v2向量夹角计算公式计算出来的；
@@ -39,4 +41,4 @@
 
 > GitHub: [SMT_Alpha0.1.0.zip](https://github.com/CppToGo/SquadPlugin/files/3558628/SMT_Alpha0.1.0.zip)  （特慢）  
 > 下载源码: [SMT_Alpha0.1.0.zip](https://github.com/CppToGo/SquadPlugin/releases)  （慢）  
-> 百度网盘: [https://pan.baidu.com/s/1UPebgpCKgbbOMLIh86Eqvg](https://pan.baidu.com/s/1UPebgpCKgbbOMLIh86Eqvg) （这个比较快）  
+> 百度网盘: [https://pan.baidu.com/s/1UPebgpCKgbbOMLIh86Eqvg](https://pan.baidu.com/s/1UPebgpCKgbbOMLIh86Eqvg) （这个比较快）
